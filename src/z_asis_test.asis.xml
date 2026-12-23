@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_ASIS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AIND_STR1>
+    <AIND_STR1>
+     <ARCHINDEX>Z_ASIS_TEST</ARCHINDEX>
+     <ITYPE>I</ITYPE>
+     <OTYP>O</OTYP>
+     <OBJECT>BC_SBAL</OBJECT>
+     <SKEY>SAP_SBAL_002</SKEY>
+     <FILEFIELD>K</FILEFIELD>
+     <OFFSFIELD>D</OFFSFIELD>
+    </AIND_STR1>
+   </AIND_STR1>
+   <AIND_STR1T>
+    <AIND_STR1T>
+     <SPRAS>E</SPRAS>
+     <ARCHINDEX>Z_ASIS_TEST</ARCHINDEX>
+     <ITYPE>I</ITYPE>
+     <TEXT>Test infostructure for abapGit</TEXT>
+    </AIND_STR1T>
+   </AIND_STR1T>
+   <AIND_STR3>
+    <AIND_STR3>
+     <ARCHINDEX>Z_ASIS_TEST</ARCHINDEX>
+     <ITYPE>I</ITYPE>
+     <FLDNR>0010</FLDNR>
+     <FIELDNAME>LOGNUMBER</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+     <REFTAB>BALHDR</REFTAB>
+     <REFFIELD>LOGNUMBER</REFFIELD>
+    </AIND_STR3>
+    <AIND_STR3>
+     <ARCHINDEX>Z_ASIS_TEST</ARCHINDEX>
+     <ITYPE>I</ITYPE>
+     <FLDNR>0020</FLDNR>
+     <FIELDNAME>OBJECT</FIELDNAME>
+     <REFTAB>BALHDR</REFTAB>
+     <REFFIELD>OBJECT</REFFIELD>
+    </AIND_STR3>
+    <AIND_STR3>
+     <ARCHINDEX>Z_ASIS_TEST</ARCHINDEX>
+     <ITYPE>I</ITYPE>
+     <FLDNR>0030</FLDNR>
+     <FIELDNAME>SUBOBJECT</FIELDNAME>
+     <REFTAB>BALHDR</REFTAB>
+     <REFFIELD>SUBOBJECT</REFFIELD>
+    </AIND_STR3>
+   </AIND_STR3>
+  </asx:values>
+ </asx:abap>
+</abapGit>
